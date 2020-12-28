@@ -127,6 +127,13 @@ Git hooks must not run `yarn install` any longer. Remove the `yarn_install` func
 
 See Starting Point for latest versions of mentioned scripts.
 
+Cleanup any dangling `node_modules` on the server(s).
+
+```bash
+yarn cache clean --all
+rm -Rf node_modules
+```
+
 ## PHPStorm Settings
 
 #### TypeScript
