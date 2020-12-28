@@ -78,10 +78,10 @@ Because Yarn PNP will flood the console with warnings, we have a custom script w
 {
   "scripts": {
     "dist": "lipemat-js-boilerplate dist",
-    "start": "lipemat-js-boilerplate start",
     "lint": "lipemat-js-boilerplate lint",
-    "test": "lipemat-js-boilerplate test",
-    "postinstall": "lipemat-js-boilerplate fix-pnp"
+    "postinstall": "lipemat-js-boilerplate fix-pnp",
+    "start": "lipemat-js-boilerplate start",
+    "test": "lipemat-js-boilerplate test"
   },
 }
 ```
@@ -91,10 +91,10 @@ If using `@lipemat/postcss-boilerplate` it must also be added there.
 ```JSON
 {
    "scripts": {
-    "postinstall": "bash ./bin/npm-post-install && lipemat-postcss-boilerplate fix-pnp",
     "dist": "lipemat-postcss-boilerplate dist",
-    "start": "lipemat-postcss-boilerplate start",
-    "lint": "lipemat-postcss-boilerplate lint"
+    "lint": "lipemat-postcss-boilerplate lint",
+    "postinstall": "bash ./bin/npm-post-install && lipemat-postcss-boilerplate fix-pnp",
+    "start": "lipemat-postcss-boilerplate start"
   },
 }
 ```
