@@ -16,6 +16,29 @@ This library no longer supports version 13 of node. While it will probably work 
 
 If you are supporting multiple version of node on your server because of some project not being migrated and some being migrated, adding `nvm use` to your deploy scripts will switch to the correct version before running `dist`.
 
+## Switching to Yarn PNP
+
+The first step is to point your project to Yarn V2 like so
+`yarn version set latest`
+
+Add the following to the generated `.yarnrc.yml` to support our special structure.
+```yml
+nodeLinker: pnp
+pnpMode: loose
+pnpFallbackMode: all
+enableScripts: false
+
+logFilters:
+  # Disable the warnings when peer dependencies are not provided due to boilerplate.
+  - code: YN0002
+    level: discard
+  # Disable warning of third party build scripts we don't let run.
+  - code: YN0004
+    level: discard
+```
+
+Adjust your `.gitignore` (see below), then run `yarn install`.
+
 ## No Longer Available Dependencies
 
 If you are using any dependency on this list, you must add it to your local package.json.
