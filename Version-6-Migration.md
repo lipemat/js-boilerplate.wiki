@@ -16,6 +16,12 @@ This library no longer supports version 13 of node. While it will probably work 
 
 If you are supporting multiple version of node on your server because of some project not being migrated and some being migrated, adding `nvm use` to your deploy scripts will switch to the correct version before running `dist`.
 
+## No Longer Available Dependencies
+
+If you are using any dependency on this list, you must add it to your local package.json.
+1. `react-router`
+2. `react-router-dom`
+
 ## Direct Dependencies
 
 Some dependencies are now required in your local `package.json` for PHPStorm and TypeScript to function.
