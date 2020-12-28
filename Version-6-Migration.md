@@ -19,7 +19,11 @@ If you are supporting multiple version of node on your server because of some pr
 ## Switching to Yarn PNP
 
 The first step is to point your project to Yarn V2 like so
-`yarn version set latest`
+
+```bash
+yarn set version berry
+yarn set version latest
+```
 
 Add the following to the generated `.yarnrc.yml` to support our special structure.
 ```yml
