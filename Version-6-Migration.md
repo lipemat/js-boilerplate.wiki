@@ -4,7 +4,7 @@ Version 6 was designed to support Yarn PNP using `loose` mode as well as Webpack
 
 The majority of migrations will only be required if you are using PNP because various configuration files a not available to extend via the typical `node_modules` folder. 
 
-**_If you are not using Yarn PNP nor any [configuration overrides](https://github.com/lipemat/js-boilerplate#configuration-overrides), you may ignore this guide as it does not pertain to you._**
+**_If you are not using Yarn PNP nor any [configuration overrides](https://github.com/lipemat/js-boilerplate#configuration-overrides), this guide is optional as it does not necessarily pertain to you, but should be followed anyway._**
 
 ## Webpack 5
 
