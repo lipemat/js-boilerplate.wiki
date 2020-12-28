@@ -4,7 +4,7 @@ Version 6 was designed to support Yarn PNP using `loose` mode as well as Webpack
 
 The majority of migrations will only be required if you are using PNP because various configuration files a not available to extend via the typical `node_modules` folder. 
 
-_**If you are not using Yarn PNP nor any [configuration overrides](https://github.com/lipemat/js-boilerplate#configuration-overrides), you may ignore this guide as it does not pertain to you **_
+**_If you are not using Yarn PNP nor any [configuration overrides](https://github.com/lipemat/js-boilerplate#configuration-overrides), you may ignore this guide as it does not pertain to you._**
 
 ## Webpack 5
 
@@ -101,9 +101,31 @@ Many of the configuration for various services must be updated to directly acces
 
 ```
 
-## Deployment Changes
+## Gitignore
+
+Add the following to prevent `install-state.gz` and `node_modules` from appearing.
+
+```
+# Yarn berry files
+install-state.gz
+dev/node_modules
+wp-content/themes/core/js/node_modules
+```
+
+Remove the following which will break the Yarn cache due to internal linking.
+
+```
+node_modules
+```
 
 
+## Deployment and Git Hook Changes
+
+You NEVER want to run `yarn install` during a deployment script as packages will be include in Git. Simply remove all references of this within your `deploy.sh`.  
+
+Git hooks must not run `yarn install` any longer. Remove the `yarn_install` function and any calls to it. No longer need to detect when `package.json` changes.
+
+See Starting Point for latest versions of mentioned scripts.
 
 ## PHPStorm Settings
 
