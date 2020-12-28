@@ -18,7 +18,7 @@ If you are supporting multiple version of node on your server because of some pr
 
 ## Direct Dependencies
 
-Some dependencies are now required in your local `package.json` for PHPStorm to TypeScript to function.
+Some dependencies are now required in your local `package.json` for PHPStorm and TypeScript to function.
 
 ```JSON
 {
@@ -26,6 +26,7 @@ Some dependencies are now required in your local `package.json` for PHPStorm to 
     "@types/jquery": "^3.5.5",
     "@types/lipemat-js-boilerplate": "https://github.com/lipemat/types-js-boilerplate.git#semver:^v1.0.0-beta-4",
     "eslint": "^6.8.0",
+    "stylelint": "^9.10.1",
     "typescript": "^4.1.3",
   }
 }
@@ -77,7 +78,7 @@ Many of the configuration for various services must be updated to directly acces
 #### .stylelintrc
 ```JSON
 {
-	"extends": "@lipemat/postcss-boilerplate/config/.stylelintrc"
+	"extends": "@lipemat/stylelint-config"
 }
 ```
 
