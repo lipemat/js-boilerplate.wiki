@@ -59,17 +59,7 @@ Some dependencies are now required in your local `package.json` for PHPStorm and
     "@types/jquery": "^3.5.5",
     "@types/lipemat-js-boilerplate": "https://github.com/lipemat/types-js-boilerplate.git#semver:^v1.0.0-beta-4",
     "eslint": "^6.8.0",
-    "stylelint": "^9.10.1",
     "typescript": "^4.1.3",
-  }
-}
-```
-
-If using `@lipemat/postcss-boilerplate` you must also add dependencies there.
-```JSON
-{
- "devDependencies": {
-    "stylelint": "^9.10.1"
   }
 }
 ```
