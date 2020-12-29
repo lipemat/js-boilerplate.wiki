@@ -176,7 +176,16 @@ Typescript must be pointed at the yarn link like so `yarn:wp-content\themes\core
 
 #### Stylelint
 
-If using Yarn PNP with `@lipemat/postcss-boilerplate` must be pointed at the yarn link like so `yarn:dev\package.json:stylelint`
+If using Yarn PNP with Stylelint cannot be enable in PHPStorm because of the following caveats:
+1. PNP requires a `package.json` to live above the level of the file being linted.
+2. PNP cannot exist at multiple levels in the same project. 
+3. The `package.json` must include the `@lipemat/stylelint-config` package.
+
+This creates multiple issues with clutter, as well as requiring duplicate packages. Technically, it may be made to work
+by moving the `package.json` file to the theme root and overriding all directories with configurations, but this adds a 
+large amount of clutter for something with relatively low value. 
+
+
 
 
 
