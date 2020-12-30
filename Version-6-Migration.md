@@ -59,6 +59,7 @@ Some dependencies are now required in your local `package.json` for PHPStorm and
     "@types/jquery": "^3",
     "@types/lipemat-js-boilerplate": "lipemat/types-js-boilerplate#semver:^1",
     "eslint": "^6",
+    "jest-cli": "^26",
     "typescript": "^4",
   }
 }
@@ -163,6 +164,10 @@ rm -Rf node_modules
 #### TypeScript
 
 Typescript must be pointed at the yarn link like so `yarn:wp-content\themes\core\js\package.json:typescript`
+
+#### Jest
+
+Jest (JS Test) must be pointed to yarn link like so `yarn:wp-content\themes\core\js\package.json:jest`
 
 #### Stylelint
 
