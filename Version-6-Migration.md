@@ -48,6 +48,7 @@ Adjust your `.gitignore` (see below), then run `yarn install`.
 If you are using any dependency on this list, you must add it to your local package.json.
 1. `react-router`
 2. `react-router-dom`
+3. `reactn`
 
 ## Direct Dependencies
 
