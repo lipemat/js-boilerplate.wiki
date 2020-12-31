@@ -100,6 +100,11 @@ If using `@lipemat/postcss-boilerplate` it must also be added there.
 
 Many of the configuration for various services must be updated to directly access the libraries instead of files within the `node_modules` directory. The majority may be found in the `/templates` directory.
 
+#### .nvmrc
+```txt
+14.15.3
+```
+
 #### .stylelintrc
 ```JSON
 {
