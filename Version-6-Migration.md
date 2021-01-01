@@ -154,6 +154,8 @@ node_modules
 
 You NEVER want to run `yarn install` during a deployment script as packages will be include in Git. Simply remove all references of this within your `deploy.sh`.  
 
+This is using a new version of node, so you'll likely need `nvm use` to be called within your `deploy.sh` before running `yarn dist` to assure you are on the correct version of node.
+
 Git hooks must not run `yarn install` any longer. Remove the `yarn_install` function and any calls to it. No longer need to detect when `package.json` changes.
 
 See Starting Point for latest versions of mentioned scripts.
