@@ -100,6 +100,9 @@ If using `@lipemat/postcss-boilerplate` it must also be added there.
 
 Many of the configuration for various services must be updated to directly access the libraries instead of files within the `node_modules` directory. The majority may be found in the `/templates` directory.
 
+#### ts
+This directory may be deleted entirely as we no longer need to manually add `jquery.d.ts` and `package.json` to a `/ts` directory. 
+
 #### .nvmrc
 ```txt
 14.15.3
