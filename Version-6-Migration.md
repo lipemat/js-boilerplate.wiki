@@ -14,8 +14,6 @@ All configuration use and rely on Webpack 5 being available. If you are using an
 
 This library no longer supports version 13 of node. While it will probably work to use earlier or later versions of node, we are no longer testing against non LTS (14) versions so it's best to simply use your NVM to change to the latest LTS 14 version. 
 
-If you are supporting multiple version of node on your server because of some project not being migrated and some being migrated, adding `nvm use` to your deploy scripts will switch to the correct version before running `dist`.
-
 ## Switching to Yarn PNP
 
 The first step is to point your project to Yarn V2 like so
@@ -153,15 +151,15 @@ node_modules
 ```
 
 
-## Deployment and Git Hook Changes
+## Deployment script
 
 You NEVER want to run `yarn install` during a deployment script as packages will be include in Git. Simply remove all references of this within your `deploy.sh`.  
 
-This is using a new version of node, so you'll likely need `nvm use` to be called within your `deploy.sh` before running `yarn dist` to assure you are on the correct version of node.
+## post-merge Git hook
 
 Git hooks must not run `yarn install` any longer. Remove the `yarn_install` function and any calls to it. No longer need to detect when `package.json` changes.
 
-See Starting Point for latest versions of mentioned scripts.
+## Cleanup
 
 Cleanup any dangling `node_modules` on the server(s).
 
