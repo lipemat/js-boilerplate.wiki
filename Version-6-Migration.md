@@ -188,7 +188,7 @@ This creates multiple issues with clutter, as well as requiring duplicate packag
 by moving the `package.json` file to the theme root and overriding all directories with configurations, but this adds a 
 large amount of clutter for something with relatively low value. 
 
-*Note:* If really needed you may install `@lipemat/stylelint-config` globally and point PHPStorm and the `.stylelintrc` extends to the absolute path of the global node folder. This works, but is not sharable with a team nor will it automatically follow the configurations of the current boilerplate versions if they are ever update and don't match the global. 
+**Note:** If really needed you may install `@lipemat/stylelint-config` globally and point PHPStorm and the `.stylelintrc` extends to the absolute path of the global node folder. This works, but is not sharable with a team nor will it automatically follow the configurations of the current boilerplate versions if they are ever update and don't match the global. 
 
 
 
