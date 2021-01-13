@@ -206,8 +206,5 @@ If you want to use it just for the JS App you may do the following:
 
 ```
 
-**Note:
-
-
 
 
