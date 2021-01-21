@@ -188,10 +188,11 @@ If using Yarn PNP with Stylelint cannot be enable in PHPStorm because of the fol
 
 If really needed you may install `@lipemat/stylelint-config` globally and point PHPStorm and the `.stylelintrc` extends to the absolute path of the global node folder. This works, but is not sharable with a team nor will it automatically follow the configurations of the current boilerplate versions if they are ever update and don't match the global. 
 
-If you want to use it just for the JS App you may do the following:
+**If you want to use it just for the JS App you may do the following:**
 
 1. Move the `.stylelintrc` file to the `js` directory.
 2. Add the following to your package.json and you will be able to enable the inspection in PHPStorm and run CSS lint via `yarn css-lint`.
+3. In PHPStorm go to 'Inspections -> CSS -> Code quality tools -> Stylelint' and enable it just for scopes which target your JS app.
 
 ```JSON
 {
