@@ -133,6 +133,29 @@ This directory may be deleted entirely as we no longer need to manually add `jqu
 
 ```
 
+## IE11 Support
+
+#### Custom properties
+IE11 does not support custom properties e.g. `--color-red: red;` natively. To make custom properties work with this library create a `variables.css` in the `src/globals/pcss` directory and add any used custom properties to it. 
+
+The app will automatically compile with fallback values for older browsers.
+
+An alternative location is `../pcss/globals/variables.css`.
+
+#### ES6 Modules
+The app will automatically detect any packages in your `package.json` which do not support ES5 and add them to the list of files that Babel will transform into ES5 code. 
+
+If you have a package which has a dependency which does not support ES5, you will need to add it to a `es6Modules` key in your `package.json` to have it transformed.
+
+**Example**
+```JSON
+{
+ "es6Modules": [
+    "buffer"
+  ]
+}
+```
+
 ## Gitignore
 
 Add the following to prevent `install-state.gz` and `node_modules` from appearing.
