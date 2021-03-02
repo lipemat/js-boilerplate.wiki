@@ -138,7 +138,7 @@ This directory may be deleted entirely as we no longer need to manually add `jqu
 #### Custom properties
 
 To allow custom properties to work with older browsers:
-1. Rename the `src/globals/pcss/variable.pcss` file to `src/globals/pcss/variables.pcss` (notice the "s" at the end).
+1. Rename the `src/globals/pcss/variable.pcss` file to `src/globals/pcss/variables.css` (notice the "s" at the end).
 2. Rename the `../pcss/globals/variable.pcss` file to `../pcss/globals/variables.css` (notice the "s" at the end).
 3. Add an `@import` for the `../pcss/globals/variables.css` file to the `default.pcss` file instead of the previous `src/globals/pcss/variables.pcss` file. 
 
