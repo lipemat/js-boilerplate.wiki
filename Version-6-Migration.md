@@ -207,14 +207,14 @@ Jest (JS Test) must be pointed to yarn link like so `yarn:wp-content\themes\core
 
 #### Stylelint
 
-If using Yarn PNP with Stylelint cannot be enable in PHPStorm because of the following caveats:
+If using Yarn PNP with Stylelint can't be enabled in PHPStorm because of the following caveats:
 1. PNP requires a `package.json` to live above the level of the file being linted.
 2. PNP cannot exist at multiple levels in the same project. 
 3. The `package.json` must include the `@lipemat/stylelint-config` package.
 
 ##### Alternative Stylelint Configurations
 
-If really needed you may install `@lipemat/stylelint-config` globally and point PHPStorm and the `.stylelintrc` extends to the absolute path of the global node folder. This works, but is not sharable with a team nor will it automatically follow the configurations of the current boilerplate versions if they are ever update and don't match the global. 
+If really needed you may install `@lipemat/stylelint-config` globally and point PHPStorm and the `.stylelintrc` extends to the absolute path of the global node folder. This works, but is not sharable with a team nor will it automatically follow the configurations of the current boilerplate versions if they are ever updated and don't match the global. 
 
 **If you want to use it just for the JS App you may do the following:**
 
