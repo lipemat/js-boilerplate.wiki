@@ -214,8 +214,6 @@ If using Yarn PNP with Stylelint can't be enabled in PHPStorm because of the fol
 
 ##### Alternative Stylelint Configurations
 
-If really needed you may install `@lipemat/stylelint-config` globally and point PHPStorm and the `.stylelintrc` extends to the absolute path of the global node folder. This works, but is not sharable with a team nor will it automatically follow the configurations of the current boilerplate versions if they are ever updated and don't match the global. 
-
 **If you want to use it just for the JS App you may do the following:**
 
 1. Move the `.stylelintrc` file to the `js` directory.
