@@ -73,3 +73,9 @@ Jest tests will continue to run via the scripts, but require some reconfiguratio
 ### Gitignore
 1. Remove -> dev/node_modules
 2. Move -> wp-content/themes/core/js/node_modules to wp-content/themes/core/node_modules
+
+## Stylelint
+PHPStorm will now support running Stylelint.
+1. Enable stylelint using new package location.
+2. Enable the stylelint inspection.
+    1. Core files only.
