@@ -2,6 +2,23 @@
 
 The following are breaking changes which must be considered when updating.
 
+### theme_path in package.json
+
+The `theme_path` has been renamed to `themeUrlPath`. This must be updated in the `package.json` file.
+
+Old
+```json
+{
+"theme_path": "/wp-content/themes/core",
+}
+```
+New
+```json
+{
+"themeUrlPath": "/wp-content/themes/core",
+}
+```
+
 ### Classnames
 
 The [classnames](https://www.npmjs.com/package/classnames) package is no longer included in the boilerplate. It was removed the boilerplate because it must be installed locally to support it's new TypeScript definitions. The [global @types/classnames](https://www.npmjs.com/package/@types/classnames) library is no longer maintained.
