@@ -45,7 +45,7 @@ If you are using [configuration overrides](https://www.npmjs.com/package/style-l
 PHPStorm will now support running Stylelint.
 1. Enable stylelint using new package location.
 2. Enable the stylelint inspection.
-    1. Core files only.
+    1. Theme Files only.
 
 ## Combined Packages
 If you are migrating to a combined package as part of version 7 the following applies to you.
