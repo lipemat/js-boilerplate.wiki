@@ -41,3 +41,35 @@ If you are using [configuration overrides](https://www.npmjs.com/package/style-l
 1. Merge in changes from the boilerplate versions.
 2. Update your configurations changes to support the new versions of the loaders.
 
+## Combined Packages
+If you are migrating to a combined package as part of version 7 the following applies to you.
+If you don't know what I'm talking about, you may ignore this section entirely.
+
+### Combined Scripts
+Some should be run in sequence, some in parallel. 
+Pay attention to `&` vs `&&` in the following examples.
+```json
+{
+  "scripts": {
+    "browserslist": "lipemat-js-boilerplate browserslist && lipemat-postcss-boilerplate browserslist",
+    "dist": "lipemat-postcss-boilerplate dist && lipemat-js-boilerplate dist",
+    "lint": "lipemat-js-boilerplate lint && lipemat-postcss-boilerplate lint",
+    "postinstall": "bash ../../../dev/bin/npm-post-install && lipemat-js-boilerplate fix-pnp",
+    "start": "lipemat-postcss-boilerplate start & lipemat-js-boilerplate start",
+    "test": "lipemat-js-boilerplate test"
+  }
+}
+```
+
+### PHPStorm NPM run configurations
+Remove all existing CSS and JS versions in favor of recreating all from the new package.json.
+
+### JEST
+
+Jest tests will continue to run via the scripts, but require some reconfigurations for PHPStorm.
+1. Working directory -> Set to root of theme instead of JS directory.
+2. Jest Options: -> --config=<path to package.json file>\js\jest.config.js
+
+### Gitignore
+1. Remove -> dev/node_modules
+2. Move -> wp-content/themes/core/js/node_modules to wp-content/themes/core/node_modules
