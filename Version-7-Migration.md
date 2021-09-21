@@ -41,6 +41,12 @@ If you are using [configuration overrides](https://www.npmjs.com/package/style-l
 1. Merge in changes from the boilerplate versions.
 2. Update your configurations changes to support the new versions of the loaders.
 
+## PostCSS Global Modules
+Previously all modules were treated as `local` first and required wrapping a global CSS class with `:global`. Now any postcss file within either a 'global' or 'globals' directory will automatically be treated a global module.
+Technically, nothing will break with the change but best to update:
+1. Remove `:global` from all CSS classes within a 'global(s)' directory.
+3. Add `:local` to any CSS classes within a 'global(s)' directory which are intended to be `:local`.
+
 ## Combined Packages
 If you are migrating to a combined package as part of version 7 the following applies to you.
 If you don't know what I'm talking about, you may ignore this section entirely.
