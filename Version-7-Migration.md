@@ -67,6 +67,15 @@ Pay attention to `&` vs `&&` in the following examples.
 }
 ```
 
+### JS path
+Since the package.json lives one level above the `js` directory, a `jsPath` is required.
+
+```json
+{
+  "jsPath": "./js"
+}
+```
+
 ### PHPStorm NPM run configurations
 Remove all existing CSS and JS versions in favor of recreating all from the new package.json.
 
