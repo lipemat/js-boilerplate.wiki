@@ -83,7 +83,7 @@ Remove all existing CSS and JS versions in favor of recreating all from the new 
 
 Jest tests will continue to run via the scripts, but require some reconfigurations for PHPStorm.
 1. Working directory -> Set to root of theme instead of JS directory.
-2. Jest Options: -> --config=<path to package.json file>\js\jest.config.js
+2. Jest Options: -> --config=js/jest.config.js
 
 ### Gitignore
 1. Remove -> dev/node_modules
