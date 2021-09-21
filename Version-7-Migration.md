@@ -41,12 +41,6 @@ If you are using [configuration overrides](https://www.npmjs.com/package/style-l
 1. Merge in changes from the boilerplate versions.
 2. Update your configurations changes to support the new versions of the loaders.
 
-## Stylelint
-PHPStorm will now support running Stylelint.
-1. Enable stylelint using new package location.
-2. Enable the stylelint inspection.
-    1. Theme Files only.
-
 ## Combined Packages
 If you are migrating to a combined package as part of version 7 the following applies to you.
 If you don't know what I'm talking about, you may ignore this section entirely.
@@ -92,5 +86,12 @@ Jest tests will continue to run via the scripts, but require some reconfiguratio
 ### Git Hooks
 1. Adjust Git hooks to only include the single package.
 2. Run dist on either .pcss or .js changes.
+
+### Stylelint
+PHPStorm will now support running Stylelint.
+1. Enable stylelint using new package location.
+2. Enable the stylelint inspection.
+    1. Theme Files only.
+3. Move .stylelintrc to new package location.
 
 
