@@ -87,6 +87,11 @@ Jest tests will continue to run via the scripts, but require some reconfiguratio
 1. Adjust Git hooks to only include the single package.
 2. Run dist on either .pcss or .js changes.
 
+### Deployments
+Deployment scripts must be updated.
+1. Run the compiling of resources from the package.json directory.
+2. Only run once, instead of separate for JS and PostCSS.
+
 ### Stylelint
 PHPStorm will now support running Stylelint.
 1. Enable stylelint using new package location.
