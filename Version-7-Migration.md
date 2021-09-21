@@ -47,6 +47,10 @@ Technically, nothing will break with the change but best to update:
 1. Remove `:global` from all CSS classes within a 'global(s)' directory.
 3. Add `:local` to any CSS classes within a 'global(s)' directory which are intended to be `:local`.
 
+PHPStorm can do a simple replace of all:
+1. Replace (enable Regex '.*') -> `:global\((.*)\)`
+2. With -> `$1`
+
 ## Combined Packages
 If you are migrating to a combined package as part of version 7 the following applies to you.
 If you don't know what I'm talking about, you may ignore this section entirely.
