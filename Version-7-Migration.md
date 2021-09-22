@@ -37,7 +37,7 @@ The major versions of the [css-loader](https://www.npmjs.com/package/css-loader)
 1. css-loader V6
 2. style-loader V3
 
-If you are using [configuration overrides](https://www.npmjs.com/package/style-loader) for the `css-loader` portion of the Webpack configurations, you'll want to:
+If you are using [configuration overrides](https://github.com/lipemat/js-boilerplate#configuration-overrides) for the `css-loader` portion of the Webpack configurations, you'll want to:
 1. Merge in changes from the boilerplate versions.
 2. Update your configurations changes to support the new versions of the loaders.
 
@@ -108,5 +108,8 @@ PHPStorm will now support running Stylelint.
 2. Enable the stylelint inspection.
     1. Theme Files only.
 3. Move .stylelintrc to new package location.
+
+### Configuration overrides
+If you are using [configuration overrides](https://github.com/lipemat/js-boilerplate#configuration-overrides), you'll need to move the `config` directory to the same directory as the new package.json.
 
 
