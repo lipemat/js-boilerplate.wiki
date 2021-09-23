@@ -70,6 +70,16 @@ Pay attention to `&` vs `&&` in the following examples.
   }
 }
 ```
+
+### Theme path
+The postcss-boilerplate requires the `theme_path` to be available. Since we renamed it for js-boilerplate, we need to 
+add it back for postcss-boilerplate
+```json
+{
+  "theme_path": "./",
+}
+```
+
 ### Root path
 Since the package.json lives one level above where it was, the `root` must be adjusted to be one level up.
 
