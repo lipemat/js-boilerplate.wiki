@@ -70,6 +70,14 @@ Pay attention to `&` vs `&&` in the following examples.
   }
 }
 ```
+### Root path
+Since the package.json lives one level above where it was, the `root` must be adjusted to be one level up.
+
+```json
+{
+  "root": "../../../"
+}
+```
 
 ### JS path
 Since the package.json lives one level above the `js` directory, a `jsPath` is required.
