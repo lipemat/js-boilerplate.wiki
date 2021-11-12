@@ -9,13 +9,13 @@ The `theme_path` has been renamed to `themeUrlPath`. This must be updated in the
 Old
 ```json
 {
-"theme_path": "/wp-content/themes/core",
+"theme_path": "/wp-content/themes/core/",
 }
 ```
 New
 ```json
 {
-"themeUrlPath": "/wp-content/themes/core",
+"themeUrlPath": "/wp-content/themes/core/",
 }
 ```
 
