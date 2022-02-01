@@ -8,6 +8,13 @@ The `dev-server.config.js` config has been rewritten _basically from scratch_ so
 
 The `webpack.dev.js` config has been adjusted to remove the extra `webpack-dev-server` and `webpack/hot` items from the `entry. See [this commit](https://github.com/lipemat/js-boilerplate/commit/cf87ec20f44eee91fc36dbda915a7d5c9298541e) for details. If you don't remove the superfluous entries, your console log will fill with "Socket failed" errors which can be maddening to debug.
 
+## `.revision` Generation
+This feature has not been used for quite some time and has now been removed. If you have the `regenerate_revision` specified in your `package.json` you'll want to use an alternate approach such as a Git hook or deployment script.
+
+This means the `root` and `regenerate_revision` values in `package.json` are now ignored and may be removed.
+
+For reference [commit](https://github.com/lipemat/js-boilerplate/commit/9fb7cbc4ba28dd47e26078620ef8b31185618196).
+
 ## React V17
 
 This package is using React V17 for all dependencies. It is recommended to update your packages/apps to support React V17 when using JS Boilerplate V8.
@@ -24,6 +31,8 @@ The following warnings will likely occur when running yarn install and are not o
 The package `@hot-loader/react-dom` is pointed to `17.0.1` but works fine with `17.0.2`.<br />
 
 There is a [issue logged](https://github.com/hot-loader/react-dom/issues/57) to prompt the maintainer to fix.
+
+
 
 
 
