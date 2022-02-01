@@ -4,6 +4,8 @@ The primary focus of Version 8 is to get on React version 17 and Webpack Dev Ser
 
 ## Config Overrides
 
+Configs are now retrieved from the root of the package instead of following the `jsPath`.
+
 The `dev-server.config.js` config has been rewritten _basically from scratch_ so you'll need to update your overrides to take into account any changes. Refer to [WebPack Dev Server migration guide](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md).
 
 The `webpack.dev.js` config has been adjusted to remove the extra `webpack-dev-server` and `webpack/hot` items from the `entry. See [this commit](https://github.com/lipemat/js-boilerplate/commit/cf87ec20f44eee91fc36dbda915a7d5c9298541e) for details. If you don't remove the superfluous entries, your console log will fill with "Socket failed" errors which can be maddening to debug.
