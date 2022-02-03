@@ -25,6 +25,7 @@ This package is using React V17 for all dependencies. It is recommended to updat
 
 You'll likely need to update the following references in package.json.
 1. `@types/react`: "^17"
+2. `eslint`: "^8"
 
 #### Expected warnings
 The following warnings will likely occur when running yarn install and are not of concern.
