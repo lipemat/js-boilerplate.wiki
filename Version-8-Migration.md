@@ -27,6 +27,12 @@ You'll likely need to update the following references in package.json.
 1. `@types/react`: "^17"
 2. `eslint`: "^8"
 
+#### JEST Setup
+The Enzyme adapter has changed to the unofficial `@wojtekmaj/enzyme-adapter-react-17` package.
+In your `setup.js` file change:
+* Old: `import Adapter from 'enzyme-adapter-react-16';`
+* New:  `import Adapter from '@wojtekmaj/enzyme-adapter-react-17';`
+
 #### Expected warnings
 The following warnings will likely occur when running yarn install and are not of concern.
 
