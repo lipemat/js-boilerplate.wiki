@@ -18,6 +18,7 @@ For reference the internal package was `react-transition-group: ^4.4.1`
 
 
 ### Internal packages with major version updates (unlikely to conflict).
+If any are specified in your local `package.json` they must be updated to match.
 1. babel-jest: ^29,
 2. jest": ^29,
 3. jest-cli: ^29,
