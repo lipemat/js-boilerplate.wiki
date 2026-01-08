@@ -20,3 +20,5 @@ The previous defaults were:
 ## Jest 30+ Now Required
 
 The package contains Jest 30, and your local package must as well.
+1. The `jest.config.ts` file must be located in the `/jest` directory.
+
