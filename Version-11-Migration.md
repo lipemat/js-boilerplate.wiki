@@ -11,3 +11,8 @@ The previous defaults were:
 2. cssTsFiles: false
 3. shortCssClasses: false
 4. jsPath: './'
+
+## `getPackageConfig` Has Been Moved to the `@lipemat/js-boilerplate-shared` Package
+
+- Any uses of the `helpers/package-config.ts` exports must now use the `@lipemat/js-boilerplate-shared` package.
+- The package configuration may now only be retrieved by calling the `getPackageConfig` function exported by `helpers/package-config.ts`.
