@@ -16,3 +16,7 @@ The previous defaults were:
 
 - Any uses of the `helpers/package-config.ts` exports must now use the `@lipemat/js-boilerplate-shared` package.
 - The package configuration may now only be retrieved by calling the `getPackageConfig` function exported by `helpers/package-config.ts`.
+
+## Jest 30+ Now Required
+
+The package contains Jest 30, and your local package must as well.
